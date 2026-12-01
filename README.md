@@ -1,9 +1,13 @@
-![Zerraf Badreddine, third-year AI and data science engineering student at ENSIA in Sidi Abdellah, Algiers. I build machine learning tools, offline-first apps and serverless automation.](assets/hero-latent.svg)
+<p align="center">
+  <img src="./assets/hero-latent.svg" alt="Zerraf Badreddine - AI and Data Science Engineering Student" width="860" />
+</p>
 
-### Systems & toolchain
+<p align="center">
+  <img src="./assets/stack-architecture.svg" alt="Systems and Toolchain" width="860" />
+</p>
 
-**AI & data** Â· Python, scikit-learn, Jupyter and synthetic data generation<br>
-**Apps & developer tools** Â· TypeScript, VS Code extensions, PyQt5 and Flutter (Dart)<br>
-**Edge & infrastructure** Â· Cloudflare Workers, KV, Cron Triggers, Oracle SQL and the Telegram API
-
-[badro.zerraf05@gmail.com](mailto:badro.zerraf05@gmail.com)
+<p align="center">
+  <a href="mailto:badro.zerraf05@gmail.com">
+    <img src="./assets/footer-signal.svg" alt="Contact badro.zerraf05@gmail.com" width="860" />
+  </a>
+</p>

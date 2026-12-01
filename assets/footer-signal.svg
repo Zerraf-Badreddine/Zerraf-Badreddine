@@ -1,15 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 62" width="860" height="62" role="img" aria-label="Contact and location footer">
   <defs>
-    <clipPath id="footerClip">
-      <rect x="1" y="1" width="858" height="60" rx="14" />
-    </clipPath>
-    <linearGradient id="waveStroke" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
-      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.22" />
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.28" />
-      <stop offset="75%" stop-color="#34D399" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
-    </linearGradient>
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
       .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
@@ -20,18 +10,20 @@
         0% { transform: translateX(0px); }
         100% { transform: translateX(-160px); }
       }
+    @media (prefers-reduced-motion: reduce) { .waveSlow { animation: none } }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="858" height="60" rx="14" fill="#090B10" stroke="#1C2230" stroke-width="1.25" />
+  <rect x="1" y="1" width="858" height="60" rx="14" fill="#0c111b" stroke="#1C2230" stroke-width="1.25" />
 
-  <g clip-path="url(#footerClip)">
+  <svg x="275" y="0" width="86" height="62" viewBox="0 0 86 62"><g>
     <path class="waveSlow"
       d="M 0 31 C 26 19, 54 19, 80 31 C 106 43, 134 43, 160 31 C 186 19, 214 19, 240 31 C 266 43, 294 43, 320 31 C 346 19, 374 19, 400 31 C 426 43, 454 43, 480 31 C 506 19, 534 19, 560 31 C 586 43, 614 43, 640 31 C 666 19, 694 19, 720 31 C 746 43, 774 43, 800 31 C 826 19, 854 19, 880 31 C 906 43, 934 43, 960 31 C 986 19, 1014 19, 1040 31"
-      fill="none" stroke="url(#waveStroke)" stroke-width="1.4" stroke-linecap="round" />
-  </g>
+      fill="none" stroke="#799cc2" stroke-width="1.4" stroke-linecap="round" />
+  </g></svg>
+  <g fill="none" stroke="#7bd9e2" stroke-width="1.5"><rect x="28" y="23" width="21" height="16" rx="3"/><path d="m29 25 9.5 7 9.5-7"/></g>
 
-  <text x="28" y="35" class="sans" font-size="12" font-weight="500" fill="#94A3B8">badro.zerraf05@gmail.com</text>
-  <text x="430" y="35" class="sans" font-size="12" font-weight="500" fill="#64748B" text-anchor="middle">ENSIA · Algiers</text>
-  <text x="832" y="35" class="mono" font-size="10.5" fill="#4B5568" text-anchor="end">36.68 N, 2.88 E</text>
+  <text x="61" y="37" class="sans" font-size="16" font-weight="500" fill="#e2ebf7">badro.zerraf05@gmail.com</text>
+  <text x="430" y="35" class="sans" font-size="16" font-weight="500" fill="#aebcd0" text-anchor="middle">ENSIA · Algiers</text>
+  <text x="832" y="35" class="mono" font-size="14" fill="#99aac2" text-anchor="end">36.68 N, 2.88 E</text>
 </svg>
