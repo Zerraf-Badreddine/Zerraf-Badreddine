@@ -1,13 +1,9 @@
-<p align="center">
-  <img src="./assets/hero-latent.svg" alt="Zerraf Badreddine - AI and Data Science Engineering Student" width="860" />
-</p>
+# Zerraf Badreddine
 
-<p align="center">
-  <img src="./assets/stack-architecture.svg" alt="Systems and Toolchain" width="860" />
-</p>
+I study AI and data science at ENSIA in Algiers. I built [Dataforge](https://github.com/Zerraf-Badreddine/Dataforge) so I could draw a dataset by hand and see how a classifier handles it.
 
-<p align="center">
-  <a href="mailto:badro.zerraf05@gmail.com">
-    <img src="./assets/footer-signal.svg" alt="Contact badro.zerraf05@gmail.com" width="860" />
-  </a>
-</p>
+![A yellow pencil sketches a decision boundary between blue dots and red crosses on graph paper.](assets/pencil-study.svg)
+
+I also build tools for student life. [Notely](https://github.com/Zerraf-Badreddine/Notely) keeps course notes, LaTeX equations and attachments together offline.
+
+[badro.zerraf05@gmail.com](mailto:badro.zerraf05@gmail.com)

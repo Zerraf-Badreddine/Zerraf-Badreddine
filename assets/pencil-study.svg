@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="234" viewBox="0 0 960 234" role="img" aria-labelledby="title desc">
+  <title id="title">A pencil-drawn dataset</title>
+  <desc id="desc">On cream graph paper, a yellow drafting pencil draws a blue curve between a cloud of blue dots and a field of vermilion crosses.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#d7d4c0" stroke-width="1"/></pattern>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5l5-5" stroke="#b6764b" stroke-width=".8"/></pattern>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #stroke-end { animation: trace 7s ease-in-out infinite; }
+      @keyframes trace { 0%, 12%, 100% {stroke-dashoffset: 1} 58%, 78% {stroke-dashoffset: 0} }
+      #pencil { animation: draw 7s ease-in-out infinite; }
+      @keyframes draw { 0%, 12%, 100% {transform: translate(-55px, -11.7px)} 58%, 78% {transform: translate(0, 0)} }
+    }
+  </style>
+  <rect width="960" height="234" fill="#f4efda"/>
+  <rect width="960" height="234" fill="url(#grid)"/>
+  <g fill="#3054a0">
+    <circle cx="26.4" cy="90.8" r="3.6"/>
+    <circle cx="407.7" cy="30.4" r="4.7"/>
+    <circle cx="647.5" cy="103.9" r="2.3"/>
+    <circle cx="110.1" cy="124.3" r="2.5"/>
+    <circle cx="140.7" cy="135.0" r="2.2"/>
+    <circle cx="598.0" cy="96.9" r="4.7"/>
+    <circle cx="423.5" cy="23.1" r="2.6"/>
+    <circle cx="686.7" cy="98.8" r="3.0"/>
+    <circle cx="152.0" cy="169.2" r="2.0"/>
+    <circle cx="93.6" cy="156.0" r="4.7"/>
+    <circle cx="339.9" cy="54.5" r="2.6"/>
+    <circle cx="353.8" cy="34.3" r="2.8"/>
+    <circle cx="748.9" cy="146.8" r="4.5"/>
+    <circle cx="44.8" cy="98.0" r="3.5"/>
+    <circle cx="260.4" cy="108.0" r="3.5"/>
+    <circle cx="592.7" cy="107.6" r="3.9"/>
+    <circle cx="33.9" cy="116.5" r="4.2"/>
+    <circle cx="165.6" cy="174.2" r="4.3"/>
+    <circle cx="608.0" cy="64.8" r="3.3"/>
+    <circle cx="253.0" cy="102.3" r="2.7"/>
+    <circle cx="581.8" cy="56.5" r="2.5"/>
+    <circle cx="190.7" cy="133.6" r="1.9"/>
+    <circle cx="309.2" cy="45.2" r="2.1"/>
+    <circle cx="524.2" cy="51.0" r="4.7"/>
+    <circle cx="76.5" cy="115.3" r="4.5"/>
+    <circle cx="443.8" cy="32.3" r="2.7"/>
+    <circle cx="453.2" cy="70.3" r="4.9"/>
+    <circle cx="438.4" cy="61.0" r="4.3"/>
+    <circle cx="175.7" cy="155.6" r="3.2"/>
+    <circle cx="384.2" cy="34.3" r="1.8"/>
+    <circle cx="62.5" cy="103.7" r="4.0"/>
+    <circle cx="46.6" cy="125.0" r="4.3"/>
+    <circle cx="143.8" cy="158.5" r="3.9"/>
+    <circle cx="260.1" cy="108.9" r="4.8"/>
+    <circle cx="227.0" cy="143.5" r="1.8"/>
+    <circle cx="271.3" cy="69.1" r="3.7"/>
+    <circle cx="243.1" cy="123.6" r="4.4"/>
+    <circle cx="228.5" cy="143.2" r="1.9"/>
+    <circle cx="621.6" cy="95.0" r="2.8"/>
+    <circle cx="679.4" cy="99.6" r="3.2"/>
+    <circle cx="628.1" cy="91.2" r="1.8"/>
+    <circle cx="488.3" cy="52.5" r="3.9"/>
+    <circle cx="713.8" cy="97.3" r="3.2"/>
+    <circle cx="158.6" cy="168.6" r="2.4"/>
+    <circle cx="69.5" cy="133.5" r="4.2"/>
+    <circle cx="131.2" cy="160.4" r="4.3"/>
+    <circle cx="316.7" cy="68.5" r="2.8"/>
+    <circle cx="468.9" cy="88.9" r="2.6"/>
+    <circle cx="331.3" cy="55.9" r="4.2"/>
+    <circle cx="715.7" cy="137.9" r="1.9"/>
+    <circle cx="713.6" cy="119.6" r="4.5"/>
+    <circle cx="176.6" cy="154.6" r="3.1"/>
+    <circle cx="664.1" cy="128.6" r="4.4"/>
+    <circle cx="324.5" cy="23.4" r="3.4"/>
+    <circle cx="143.4" cy="154.9" r="4.9"/>
+    <circle cx="331.7" cy="41.4" r="2.0"/>
+    <circle cx="688.5" cy="109.3" r="3.2"/>
+    <circle cx="231.9" cy="121.9" r="2.1"/>
+    <circle cx="352.0" cy="69.1" r="3.7"/>
+    <circle cx="316.2" cy="62.2" r="2.0"/>
+    <circle cx="122.3" cy="160.1" r="4.3"/>
+    <circle cx="496.4" cy="64.4" r="3.0"/>
+    <circle cx="95.1" cy="152.9" r="4.0"/>
+    <circle cx="540.6" cy="51.1" r="3.3"/>
+    <circle cx="52.8" cy="94.7" r="4.0"/>
+    <circle cx="714.3" cy="95.8" r="2.1"/>
+    <circle cx="568.4" cy="66.1" r="4.1"/>
+    <circle cx="395.7" cy="50.2" r="3.5"/>
+    <circle cx="560.7" cy="68.2" r="4.6"/>
+    <circle cx="452.3" cy="29.8" r="2.7"/>
+    <circle cx="24.1" cy="107.6" r="4.1"/>
+    <circle cx="512.2" cy="44.7" r="4.0"/>
+    <circle cx="648.7" cy="91.7" r="2.0"/>
+    <circle cx="524.9" cy="93.7" r="2.1"/>
+    <circle cx="587.6" cy="64.0" r="4.8"/>
+    <circle cx="140.4" cy="159.8" r="3.1"/>
+  </g>
+  <path fill="none" stroke="#bb4d36" stroke-width="2.2" stroke-linecap="round" d="M267.1 143.8l7.1 7.1m0 -7.1l-7.1 7.1
+    M669.3 163.9l5.8 5.8m0 -5.8l-5.8 5.8
+    M618.2 175.0l4.4 4.4m0 -4.4l-4.4 4.4
+    M31.6 179.7l4.1 4.1m0 -4.1l-4.1 4.1
+    M293.2 159.5l7.6 7.6m0 -7.6l-7.6 7.6
+    M526.2 159.3l4.5 4.5m0 -4.5l-4.5 4.5
+    M465.9 146.1l6.6 6.6m0 -6.6l-6.6 6.6
+    M142.4 206.8l4.2 4.2m0 -4.2l-4.2 4.2
+    M210.3 222.3l3.9 3.9m0 -3.9l-3.9 3.9
+    M403.6 116.9l4.1 4.1m0 -4.1l-4.1 4.1
+    M311.2 140.6l3.6 3.6m0 -3.6l-3.6 3.6
+    M459.6 161.7l5.3 5.3m0 -5.3l-5.3 5.3
+    M559.0 165.1l6.7 6.7m0 -6.7l-6.7 6.7
+    M42.0 195.0l6.4 6.4m0 -6.4l-6.4 6.4
+    M55.8 214.6l6.6 6.6m0 -6.6l-6.6 6.6
+    M30.2 171.9l3.9 3.9m0 -3.9l-3.9 3.9
+    M303.7 177.2l4.3 4.3m0 -4.3l-4.3 4.3
+    M193.2 249.5l6.5 6.5m0 -6.5l-6.5 6.5
+    M412.7 107.3l6.2 6.2m0 -6.2l-6.2 6.2
+    M234.1 202.3l4.1 4.1m0 -4.1l-4.1 4.1
+    M693.9 172.9l5.9 5.9m0 -5.9l-5.9 5.9
+    M583.8 142.7l6.0 6.0m0 -6.0l-6.0 6.0
+    M676.1 181.8l4.5 4.5m0 -4.5l-4.5 4.5
+    M379.4 143.9l5.5 5.5m0 -5.5l-5.5 5.5
+    M334.5 139.4l6.5 6.5m0 -6.5l-6.5 6.5
+    M671.4 186.3l4.2 4.2m0 -4.2l-4.2 4.2
+    M221.0 224.9l6.5 6.5m0 -6.5l-6.5 6.5
+    M162.4 258.6l7.4 7.4m0 -7.4l-7.4 7.4
+    M415.3 114.7l4.8 4.8m0 -4.8l-4.8 4.8
+    M73.0 175.5l7.4 7.4m0 -7.4l-7.4 7.4
+    M487.9 147.7l4.9 4.9m0 -4.9l-4.9 4.9
+    M207.2 214.8l7.5 7.5m0 -7.5l-7.5 7.5
+    M621.8 193.3l5.9 5.9m0 -5.9l-5.9 5.9
+    M323.4 147.6l3.9 3.9m0 -3.9l-3.9 3.9
+    M375.6 151.0l6.9 6.9m0 -6.9l-6.9 6.9
+    M630.8 189.8l7.6 7.6m0 -7.6l-7.6 7.6
+    M687.3 204.6l7.1 7.1m0 -7.1l-7.1 7.1
+    M680.3 164.2l3.8 3.8m0 -3.8l-3.8 3.8
+    M280.2 175.1l6.7 6.7m0 -6.7l-6.7 6.7
+    M94.8 187.8l5.9 5.9m0 -5.9l-5.9 5.9
+    M569.6 168.5l6.7 6.7m0 -6.7l-6.7 6.7
+    M589.0 152.9l5.1 5.1m0 -5.1l-5.1 5.1
+    M279.2 145.2l5.3 5.3m0 -5.3l-5.3 5.3
+    M680.3 172.6l7.3 7.3m0 -7.3l-7.3 7.3
+    M471.3 155.8l5.0 5.0m0 -5.0l-5.0 5.0
+    M543.8 146.9l7.1 7.1m0 -7.1l-7.1 7.1
+    M91.0 215.4l6.4 6.4m0 -6.4l-6.4 6.4
+    M157.9 237.7l4.5 4.5m0 -4.5l-4.5 4.5
+    M352.8 157.5l6.5 6.5m0 -6.5l-6.5 6.5
+    M316.1 160.0l6.9 6.9m0 -6.9l-6.9 6.9
+    M652.5 176.1l4.6 4.6m0 -4.6l-4.6 4.6
+    M553.7 162.7l5.0 5.0m0 -5.0l-5.0 5.0
+    M557.2 157.1l4.0 4.0m0 -4.0l-4.0 4.0
+    M86.4 225.7l4.2 4.2m0 -4.2l-4.2 4.2
+    M72.6 175.2l6.8 6.8m0 -6.8l-6.8 6.8
+    M345.8 127.1l7.4 7.4m0 -7.4l-7.4 7.4
+    M294.9 169.1l6.2 6.2m0 -6.2l-6.2 6.2
+    M76.0 189.3l4.3 4.3m0 -4.3l-4.3 4.3
+    M356.5 143.1l5.0 5.0m0 -5.0l-5.0 5.0
+    M515.0 177.1l7.5 7.5m0 -7.5l-7.5 7.5
+    M624.5 182.5l7.2 7.2m0 -7.2l-7.2 7.2
+    M203.8 184.4l4.1 4.1m0 -4.1l-4.1 4.1
+    M300.4 164.4l4.4 4.4m0 -4.4l-4.4 4.4
+    M531.4 192.1l7.0 7.0m0 -7.0l-7.0 7.0
+    M141.6 240.0l7.1 7.1m0 -7.1l-7.1 7.1
+    M478.8 161.3l4.3 4.3m0 -4.3l-4.3 4.3
+    M432.7 109.7l4.2 4.2m0 -4.2l-4.2 4.2
+    M253.8 187.7l5.0 5.0m0 -5.0l-5.0 5.0
+    M76.8 189.5l7.6 7.6m0 -7.6l-7.6 7.6
+    M393.5 117.7l4.7 4.7m0 -4.7l-4.7 4.7
+    M596.0 156.6l5.1 5.1m0 -5.1l-5.1 5.1
+    M582.8 179.5l5.4 5.4m0 -5.4l-5.4 5.4
+    M519.1 148.3l4.3 4.3m0 -4.3l-4.3 4.3
+    M504.0 182.4l5.8 5.8m0 -5.8l-5.8 5.8
+    M119.3 244.2l7.0 7.0m0 -7.0l-7.0 7.0
+    M686.3 167.8l6.8 6.8m0 -6.8l-6.8 6.8"/>
+  <g fill="none" stroke="#263e78" stroke-width="2.8" stroke-linecap="round">
+    <path d="M-15 120.0C1.7 125.7 18.3 133.7 35 142.7C51.7 151.7 68.3 161.7 85 170.0C101.7 178.2 118.3 184.6 135 186.9C151.7 189.2 168.3 187.4 185 181.5C201.7 175.6 218.3 165.7 235 154.1C251.7 142.5 268.3 129.4 285 117.9C301.7 106.5 318.3 96.8 335 90.8C351.7 84.8 368.3 82.5 385 83.3C401.7 84.1 418.3 88.0 435 92.9C451.7 97.8 468.3 103.5 485 108.4C501.7 113.2 518.3 117.1 535 119.8C551.7 122.5 568.3 124.2 585 126.1C591.7 126.9 598.3 127.6 605 128.6"/>
+    <path id="stroke-end" d="M605 128.6l55 11.7" pathLength="1" stroke-dasharray="1 1"/>
+  </g>
+  <g id="pencil"><g transform="translate(660 140.3) rotate(-21)">
+    <path d="M0 0l42-16h224v32H42Z" transform="translate(4 6)" fill="#756c51" opacity=".17"/>
+    <path d="M0 0l42-16 8 7-4 9 4 8-8 8Z" fill="#dbab78"/>
+    <path d="M0 0l46 0 4 8-8 8Z" fill="#c88e62"/>
+    <path d="M0 0l42-16 8 7-4 9 4 8-8 8Z" fill="url(#hatch)"/>
+    <path d="M0 0l12-4 2 3-1 5Z" fill="#263345"/>
+    <path d="M42-16h195v32H42l5-9-5-7 5-8Z" fill="#ecaa30"/>
+    <path d="M42-16h195v8H47Z" fill="#fbd473"/>
+    <path d="M47 7h190v9H42Z" fill="#cb8020"/>
+    <path d="M68-1h119" stroke="#a26626" stroke-width="1.4"/>
+    <rect x="232" y="-16" width="25" height="32" fill="#747e7b"/>
+    <path d="M237-15v30m4-30v30m11-30v30" stroke="#c5c9b7" stroke-width="2"/>
+    <path d="M257-16h15q9 0 9 9V7q0 9-9 9h-15Z" fill="#cd6d59"/>
+    <path d="M258-10h16" stroke="#e8997e" stroke-width="3"/>
+  </g></g>
+</svg>
