@@ -15,12 +15,6 @@
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0.08" />
     </linearGradient>
 
-    <linearGradient id="hero-title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f8fafc" />
-      <stop offset="70%" stop-color="#e2e8f0" />
-      <stop offset="100%" stop-color="#93c5fd" />
-    </linearGradient>
-
     <linearGradient id="hero-rule-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.85" />
       <stop offset="100%" stop-color="#60a5fa" stop-opacity="0" />
@@ -107,7 +101,7 @@
   <!-- Left Editorial Typography -->
   <text x="48" y="56" class="hero-sans" font-size="11.5" font-weight="500" fill="#8b949e" letter-spacing="2.1">ENSIA  ·  AI &amp; DATA SCIENCE</text>
 
-  <text x="46" y="106" class="hero-sans" font-size="42" font-weight="600" fill="url(#hero-title-grad)" letter-spacing="0.4">Zerraf Badreddine</text>
+  <text x="46" y="106" class="hero-sans" font-size="42" font-weight="600" fill="#f0f6fc" letter-spacing="0.4">Zerraf Badreddine</text>
 
   <rect x="48" y="124" width="196" height="2" rx="1" fill="url(#hero-rule-grad)" />
 
