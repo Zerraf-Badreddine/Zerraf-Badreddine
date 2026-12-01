@@ -6,98 +6,63 @@
 
     <linearGradient id="hero-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0d1117" />
-      <stop offset="55%" stop-color="#101622" />
-      <stop offset="100%" stop-color="#131924" />
+      <stop offset="100%" stop-color="#121821" />
     </linearGradient>
 
     <linearGradient id="hero-border" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.26" />
-      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.24" />
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.12" />
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.08" />
     </linearGradient>
 
-    <linearGradient id="hero-title-grad" x1="0%" y1="0%" x2="100%" y2="15%">
+    <linearGradient id="hero-title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#f8fafc" />
-      <stop offset="55%" stop-color="#e0f2fe" />
-      <stop offset="100%" stop-color="#c7d2fe" />
+      <stop offset="70%" stop-color="#e2e8f0" />
+      <stop offset="100%" stop-color="#93c5fd" />
     </linearGradient>
 
     <linearGradient id="hero-rule-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9" />
-      <stop offset="60%" stop-color="#818cf8" stop-opacity="0.7" />
-      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0" />
-    </linearGradient>
-
-    <linearGradient id="hero-wave-primary" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
-      <stop offset="22%" stop-color="#38bdf8" stop-opacity="0.9" />
-      <stop offset="62%" stop-color="#818cf8" stop-opacity="0.9" />
-      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0" />
-    </linearGradient>
-
-    <linearGradient id="hero-wave-secondary" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#818cf8" stop-opacity="0" />
-      <stop offset="30%" stop-color="#818cf8" stop-opacity="0.55" />
-      <stop offset="75%" stop-color="#a78bfa" stop-opacity="0.5" />
-      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0" />
-    </linearGradient>
-
-    <linearGradient id="hero-wave-fill" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.13" />
-      <stop offset="70%" stop-color="#818cf8" stop-opacity="0.04" />
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0" />
     </linearGradient>
 
     <filter id="hero-glow-blur" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="34" />
-    </filter>
-
-    <filter id="hero-dot-glow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="3" />
+      <feGaussianBlur stdDeviation="36" />
     </filter>
 
     <style>
       .hero-sans {
         font-family: 'SF Pro Rounded', 'Nunito', 'Plus Jakarta Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
       }
-      .hero-drift-a {
-        animation: heroDriftA 7.5s ease-in-out infinite;
-      }
-      .hero-drift-b {
-        animation: heroDriftB 8.5s ease-in-out infinite;
-      }
-      .hero-drift-c {
-        animation: heroDriftA 10s ease-in-out infinite 1.2s;
-      }
-      .hero-pulse-a {
+      .hero-orbit-cw {
         transform-box: fill-box;
         transform-origin: center;
-        animation: heroPulse 4.6s ease-in-out infinite;
+        animation: heroSpinCW 36s linear infinite;
       }
-      .hero-pulse-b {
+      .hero-orbit-ccw {
         transform-box: fill-box;
         transform-origin: center;
-        animation: heroPulse 4.6s ease-in-out infinite 1.6s;
+        animation: heroSpinCCW 48s linear infinite;
       }
-      .hero-pulse-c {
+      .hero-core-pulse {
         transform-box: fill-box;
         transform-origin: center;
-        animation: heroPulse 4.6s ease-in-out infinite 3.1s;
+        animation: heroCore 5s ease-in-out infinite;
       }
-      @keyframes heroDriftA {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-6px); }
+      @keyframes heroSpinCW {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
       }
-      @keyframes heroDriftB {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(6px); }
+      @keyframes heroSpinCCW {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
       }
-      @keyframes heroPulse {
-        0%, 100% { transform: scale(1); opacity: 0.72; }
-        50% { transform: scale(1.22); opacity: 1; }
+      @keyframes heroCore {
+        0%, 100% { transform: scale(1); opacity: 0.75; }
+        50% { transform: scale(1.12); opacity: 1; }
       }
       @media (prefers-reduced-motion: reduce) {
-        .hero-drift-a, .hero-drift-b, .hero-drift-c, .hero-pulse-a, .hero-pulse-b, .hero-pulse-c {
+        .hero-orbit-cw, .hero-orbit-ccw, .hero-core-pulse {
           animation: none;
         }
       }
@@ -108,57 +73,49 @@
   <rect x="1" y="1" width="858" height="258" rx="18" fill="url(#hero-bg)" stroke="url(#hero-border)" stroke-width="1" />
 
   <g clip-path="url(#hero-clip)">
-    <!-- Diffused Ambient Glows -->
-    <ellipse cx="670" cy="126" rx="190" ry="110" fill="#38bdf8" opacity="0.11" filter="url(#hero-glow-blur)" />
-    <ellipse cx="740" cy="160" rx="150" ry="95" fill="#818cf8" opacity="0.11" filter="url(#hero-glow-blur)" />
-    <ellipse cx="140" cy="40" rx="160" ry="80" fill="#a78bfa" opacity="0.06" filter="url(#hero-glow-blur)" />
+    <!-- Subtle Single-Accent Ambient Glow -->
+    <circle cx="678" cy="130" r="145" fill="#60a5fa" opacity="0.09" filter="url(#hero-glow-blur)" />
 
-    <!-- Right-side Cubic Bezier Wave & Depth Particle Field -->
-    <g class="hero-drift-c" opacity="0.45">
-      <path d="M 436 184 C 504 176, 548 92, 628 104 C 708 116, 750 176, 842 108" fill="none" stroke="url(#hero-wave-secondary)" stroke-width="1.1" stroke-linecap="round" />
-      <path d="M 454 134 C 520 124, 566 56, 646 70 C 724 84, 766 138, 846 78" fill="none" stroke="url(#hero-wave-secondary)" stroke-width="0.9" stroke-dasharray="3 6" stroke-linecap="round" />
+    <!-- Right-side Minimal Geometric Orbital Graphic -->
+    <g transform="translate(678, 130)">
+      <!-- Hairline Crosshair Axes -->
+      <line x1="-130" y1="0" x2="130" y2="0" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1" />
+      <line x1="0" y1="-115" x2="0" y2="115" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1" />
+
+      <!-- Outer Subtle Ring -->
+      <circle cx="0" cy="0" r="102" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1" />
+
+      <!-- Rotating Dashed Arc Ring -->
+      <g class="hero-orbit-cw">
+        <circle cx="0" cy="0" r="78" fill="none" stroke="#60a5fa" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="38 18 10 18" stroke-linecap="round" />
+        <circle cx="78" cy="0" r="3" fill="#60a5fa" opacity="0.85" />
+        <circle cx="-78" cy="0" r="2.2" fill="#93c5fd" opacity="0.55" />
+      </g>
+
+      <!-- Counter-Rotating Inner Ring -->
+      <g class="hero-orbit-ccw">
+        <circle cx="0" cy="0" r="52" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="24 14" stroke-linecap="round" />
+        <circle cx="0" cy="-52" r="2.6" fill="#e2e8f0" opacity="0.8" />
+      </g>
+
+      <!-- Inner Core Ring & Center Dot -->
+      <circle class="hero-core-pulse" cx="0" cy="0" r="24" fill="#60a5fa" fill-opacity="0.06" stroke="#60a5fa" stroke-opacity="0.32" stroke-width="1.2" />
+      <circle cx="0" cy="0" r="4" fill="#60a5fa" opacity="0.95" />
     </g>
-
-    <g class="hero-drift-a">
-      <path d="M 432 170 C 506 164, 548 84, 628 100 C 708 116, 748 164, 844 96 L 844 260 L 432 260 Z" fill="url(#hero-wave-fill)" />
-      <path d="M 432 170 C 506 164, 548 84, 628 100 C 708 116, 748 164, 844 96" fill="none" stroke="url(#hero-wave-primary)" stroke-width="2.2" stroke-linecap="round" />
-    </g>
-
-    <g class="hero-drift-b">
-      <path d="M 444 150 C 516 142, 558 68, 636 84 C 714 100, 754 146, 844 82" fill="none" stroke="url(#hero-wave-secondary)" stroke-width="1.25" stroke-dasharray="4 6" stroke-linecap="round" />
-    </g>
-
-    <!-- Depth Particles (varied size and opacity) -->
-    <circle cx="486" cy="118" r="1.8" fill="#38bdf8" opacity="0.28" />
-    <circle cx="516" cy="158" r="2" fill="#818cf8" opacity="0.32" />
-    <circle cx="556" cy="76" r="2.2" fill="#38bdf8" opacity="0.52" />
-    <circle cx="586" cy="148" r="1.9" fill="#a78bfa" opacity="0.38" />
-    <circle cx="672" cy="64" r="2" fill="#a78bfa" opacity="0.45" />
-    <circle cx="718" cy="144" r="2.2" fill="#38bdf8" opacity="0.42" />
-    <circle cx="786" cy="72" r="2" fill="#818cf8" opacity="0.46" />
-    <circle cx="808" cy="168" r="2.1" fill="#a78bfa" opacity="0.34" />
-
-    <!-- Highlighted Particle Nodes -->
-    <circle cx="628" cy="100" r="6" fill="#38bdf8" opacity="0.38" filter="url(#hero-dot-glow)" />
-    <circle class="hero-pulse-a" cx="534" cy="96" r="3.2" fill="#38bdf8" opacity="0.82" />
-    <circle class="hero-pulse-b" cx="628" cy="100" r="3.8" fill="#f1f5f9" opacity="0.92" />
-    <circle class="hero-pulse-c" cx="702" cy="88" r="3.1" fill="#38bdf8" opacity="0.78" />
-    <circle class="hero-pulse-b" cx="614" cy="162" r="3" fill="#818cf8" opacity="0.72" />
-    <circle class="hero-pulse-a" cx="754" cy="156" r="3.2" fill="#a78bfa" opacity="0.75" />
   </g>
 
   <!-- Left Editorial Typography -->
-  <text x="48" y="56" class="hero-sans" font-size="11.5" font-weight="500" fill="#94a3b8" letter-spacing="2.1">ENSIA  ·  AI &amp; DATA SCIENCE</text>
+  <text x="48" y="56" class="hero-sans" font-size="11.5" font-weight="500" fill="#8b949e" letter-spacing="2.1">ENSIA  ·  AI &amp; DATA SCIENCE</text>
 
   <text x="46" y="106" class="hero-sans" font-size="42" font-weight="600" fill="url(#hero-title-grad)" letter-spacing="0.4">Zerraf Badreddine</text>
 
-  <rect x="48" y="124" width="204" height="2.2" rx="1.1" fill="url(#hero-rule-grad)" />
+  <rect x="48" y="124" width="196" height="2" rx="1" fill="url(#hero-rule-grad)" />
 
   <text x="48" y="160" class="hero-sans" font-size="15.5" font-weight="400" fill="#cbd5e1" letter-spacing="0.2">3rd year engineering student building ML data tools,</text>
   <text x="48" y="184" class="hero-sans" font-size="15.5" font-weight="400" fill="#cbd5e1" letter-spacing="0.2">offline-first apps, and serverless automation.</text>
 
-  <line x1="48" y1="210" x2="380" y2="210" stroke="#94a3b8" stroke-opacity="0.14" stroke-width="1" />
-  <text x="48" y="232" class="hero-sans" font-size="12.5" font-weight="500" fill="#94a3b8" letter-spacing="0.3">@Zerraf-Badreddine</text>
-  <text x="184" y="232" class="hero-sans" font-size="12.5" font-weight="400" fill="#475569">·</text>
-  <text x="198" y="232" class="hero-sans" font-size="12.5" font-weight="400" fill="#94a3b8" letter-spacing="0.25">Sidi Abdellah, Algiers</text>
+  <line x1="48" y1="210" x2="380" y2="210" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1" />
+  <text x="48" y="232" class="hero-sans" font-size="12.5" font-weight="500" fill="#8b949e" letter-spacing="0.3">@Zerraf-Badreddine</text>
+  <text x="184" y="232" class="hero-sans" font-size="12.5" font-weight="400" fill="#484f58">·</text>
+  <text x="198" y="232" class="hero-sans" font-size="12.5" font-weight="400" fill="#8b949e" letter-spacing="0.25">Sidi Abdellah, Algiers</text>
 </svg>

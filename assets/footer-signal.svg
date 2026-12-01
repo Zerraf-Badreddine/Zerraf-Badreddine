@@ -6,20 +6,21 @@
 
     <linearGradient id="footer-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0d1117" />
-      <stop offset="55%" stop-color="#101622" />
-      <stop offset="100%" stop-color="#131924" />
+      <stop offset="100%" stop-color="#121821" />
     </linearGradient>
 
     <linearGradient id="footer-border" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
-      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.22" />
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.1" />
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.1" />
     </linearGradient>
 
     <linearGradient id="footer-wave-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.1" />
-      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.1" />
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0" />
+      <stop offset="18%" stop-color="#60a5fa" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#93c5fd" stop-opacity="0.75" />
+      <stop offset="82%" stop-color="#60a5fa" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0" />
     </linearGradient>
 
     <filter id="footer-glow-blur" x="-30%" y="-80%" width="160%" height="260%">
@@ -31,7 +32,7 @@
         font-family: 'SF Pro Rounded', 'Nunito', 'Plus Jakarta Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
       }
       .footer-wave-flow {
-        animation: footerDrift 5.2s linear infinite;
+        animation: footerDrift 5.5s linear infinite;
       }
       @keyframes footerDrift {
         0% { transform: translateX(0px); }
@@ -49,23 +50,23 @@
   <rect x="1" y="1" width="858" height="60" rx="18" fill="url(#footer-bg)" stroke="url(#footer-border)" stroke-width="1" />
 
   <g clip-path="url(#footer-clip)">
-    <ellipse cx="430" cy="31" rx="160" ry="30" fill="#818cf8" opacity="0.07" filter="url(#footer-glow-blur)" />
+    <ellipse cx="484" cy="31" rx="180" ry="26" fill="#60a5fa" opacity="0.05" filter="url(#footer-glow-blur)" />
   </g>
 
   <!-- Left: Envelope + Email (x=36) -->
-  <g fill="none" stroke="#38bdf8" stroke-opacity="0.85" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="none" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
     <rect x="36" y="23" width="21" height="16" rx="4" />
     <path d="M 37.5 25 L 46.5 31.5 L 55.5 25" />
   </g>
   <text x="67" y="35.5" class="footer-sans" font-size="14.5" font-weight="500" fill="#e2e8f0" letter-spacing="0.2">badro.zerraf05@gmail.com</text>
 
-  <!-- Center: Wave Divider centered at x=430 (x=378..482) -->
-  <svg x="378" y="11" width="104" height="40" viewBox="0 0 104 40">
+  <!-- Center: Long Wave Line bridging Email and School (x=276..692, width=416) -->
+  <svg x="276" y="11" width="416" height="40" viewBox="0 0 416 40">
     <path class="footer-wave-flow"
-      d="M -80 20 C -67 11, -53 11, -40 20 C -27 29, -13 29, 0 20 C 13 11, 27 11, 40 20 C 53 29, 67 29, 80 20 C 93 11, 107 11, 120 20 C 133 29, 147 29, 160 20 C 173 11, 187 11, 200 20"
-      fill="none" stroke="url(#footer-wave-grad)" stroke-width="1.6" stroke-linecap="round" />
+      d="M -80 20 C -67 12, -53 12, -40 20 C -27 28, -13 28, 0 20 C 13 12, 27 12, 40 20 C 53 28, 67 28, 80 20 C 93 12, 107 12, 120 20 C 133 28, 147 28, 160 20 C 173 12, 187 12, 200 20 C 213 28, 227 28, 240 20 C 253 12, 267 12, 280 20 C 293 28, 307 28, 320 20 C 333 12, 347 12, 360 20 C 373 28, 387 28, 400 20 C 413 12, 427 12, 440 20 C 453 28, 467 28, 480 20 C 493 12, 507 12, 520 20"
+      fill="none" stroke="url(#footer-wave-grad)" stroke-width="1.5" stroke-linecap="round" />
   </svg>
 
   <!-- Right: Location aligned to x=824 -->
-  <text x="824" y="35.5" class="footer-sans" font-size="14.5" font-weight="500" fill="#94a3b8" text-anchor="end" letter-spacing="0.2">ENSIA · Algiers</text>
+  <text x="824" y="35.5" class="footer-sans" font-size="14.5" font-weight="500" fill="#8b949e" text-anchor="end" letter-spacing="0.2">ENSIA · Algiers</text>
 </svg>
