@@ -5,26 +5,43 @@
     </clipPath>
 
     <linearGradient id="footer-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117" />
-      <stop offset="100%" stop-color="#121821" />
+      <stop offset="0%" stop-color="#11151c" />
+      <stop offset="100%" stop-color="#0b0e14" />
     </linearGradient>
 
-    <linearGradient id="footer-border" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.1" />
-      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.1" />
+    <linearGradient id="footer-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.045" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.015" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="footer-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.20" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05" />
+    </linearGradient>
+
+    <linearGradient id="footer-top-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="0.28" />
+      <stop offset="70%" stop-color="#ffffff" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
     </linearGradient>
 
     <linearGradient id="footer-wave-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0" />
-      <stop offset="18%" stop-color="#60a5fa" stop-opacity="0.55" />
-      <stop offset="50%" stop-color="#93c5fd" stop-opacity="0.75" />
-      <stop offset="82%" stop-color="#60a5fa" stop-opacity="0.55" />
-      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0" />
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="18%" stop-color="#e2e8f0" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.38" />
+      <stop offset="82%" stop-color="#e2e8f0" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
     </linearGradient>
 
-    <filter id="footer-glow-blur" x="-30%" y="-80%" width="160%" height="260%">
-      <feGaussianBlur stdDeviation="24" />
+    <filter id="footer-grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch" result="noise" />
+      <feColorMatrix type="saturate" values="0" in="noise" result="grayNoise" />
+      <feComponentTransfer in="grayNoise" result="softNoise">
+        <feFuncA type="linear" slope="0.045" />
+      </feComponentTransfer>
     </filter>
 
     <style>
@@ -46,27 +63,29 @@
     </style>
   </defs>
 
-  <!-- Outer Bento Footer -->
+  <!-- Outer Smoked Acrylic Footer -->
   <rect x="1" y="1" width="858" height="60" rx="18" fill="url(#footer-bg)" stroke="url(#footer-border)" stroke-width="1" />
 
   <g clip-path="url(#footer-clip)">
-    <ellipse cx="484" cy="31" rx="180" ry="26" fill="#60a5fa" opacity="0.05" filter="url(#footer-glow-blur)" />
+    <rect x="1" y="1" width="858" height="60" fill="url(#footer-sheen)" />
+    <rect x="1" y="1" width="858" height="60" filter="url(#footer-grain)" />
+    <line x1="24" y1="1.5" x2="836" y2="1.5" stroke="url(#footer-top-rim)" stroke-width="1" />
   </g>
 
   <!-- Left: Envelope + Email (x=36) -->
-  <g fill="none" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="none" stroke="#e2e8f0" stroke-opacity="0.72" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
     <rect x="36" y="23" width="21" height="16" rx="4" />
     <path d="M 37.5 25 L 46.5 31.5 L 55.5 25" />
   </g>
-  <text x="67" y="35.5" class="footer-sans" font-size="14.5" font-weight="500" fill="#e2e8f0" letter-spacing="0.2">badro.zerraf05@gmail.com</text>
+  <text x="67" y="35.5" class="footer-sans" font-size="14.5" font-weight="500" fill="#e5e7eb" letter-spacing="0.2">badro.zerraf05@gmail.com</text>
 
-  <!-- Center: Long Wave Line bridging Email and School (x=276..692, width=416) -->
+  <!-- Center: Long Subtle Frosted Wave bridging Email and School (x=276..692, width=416) -->
   <svg x="276" y="11" width="416" height="40" viewBox="0 0 416 40">
     <path class="footer-wave-flow"
       d="M -80 20 C -67 12, -53 12, -40 20 C -27 28, -13 28, 0 20 C 13 12, 27 12, 40 20 C 53 28, 67 28, 80 20 C 93 12, 107 12, 120 20 C 133 28, 147 28, 160 20 C 173 12, 187 12, 200 20 C 213 28, 227 28, 240 20 C 253 12, 267 12, 280 20 C 293 28, 307 28, 320 20 C 333 12, 347 12, 360 20 C 373 28, 387 28, 400 20 C 413 12, 427 12, 440 20 C 453 28, 467 28, 480 20 C 493 12, 507 12, 520 20"
-      fill="none" stroke="url(#footer-wave-grad)" stroke-width="1.5" stroke-linecap="round" />
+      fill="none" stroke="url(#footer-wave-grad)" stroke-width="1.4" stroke-linecap="round" />
   </svg>
 
   <!-- Right: Location aligned to x=824 -->
-  <text x="824" y="35.5" class="footer-sans" font-size="14.5" font-weight="500" fill="#8b949e" text-anchor="end" letter-spacing="0.2">ENSIA · Algiers</text>
+  <text x="824" y="35.5" class="footer-sans" font-size="14.5" font-weight="500" fill="#9ca3af" text-anchor="end" letter-spacing="0.2">ENSIA · Algiers</text>
 </svg>
