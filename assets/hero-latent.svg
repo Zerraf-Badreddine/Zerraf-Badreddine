@@ -105,7 +105,7 @@
 
   <rect x="48" y="124" width="196" height="2" rx="1" fill="url(#hero-rule-grad)" />
 
-  <text x="48" y="160" class="hero-sans" font-size="15.5" font-weight="400" fill="#cbd5e1" letter-spacing="0.2">3rd year engineering student building ML data tools,</text>
+  <text x="48" y="160" class="hero-sans" font-size="15.5" font-weight="400" fill="#cbd5e1" letter-spacing="0.2">4th year engineering student building ML data tools,</text>
   <text x="48" y="184" class="hero-sans" font-size="15.5" font-weight="400" fill="#cbd5e1" letter-spacing="0.2">offline-first apps, and serverless automation.</text>
 
   <line x1="48" y1="210" x2="380" y2="210" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1" />
