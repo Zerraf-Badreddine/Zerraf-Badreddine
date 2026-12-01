@@ -1,27 +1,71 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 62" width="860" height="62" role="img" aria-label="Contact and location footer">
   <defs>
+    <clipPath id="footer-clip">
+      <rect x="1" y="1" width="858" height="60" rx="18" />
+    </clipPath>
+
+    <linearGradient id="footer-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="55%" stop-color="#101622" />
+      <stop offset="100%" stop-color="#131924" />
+    </linearGradient>
+
+    <linearGradient id="footer-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.22" />
+    </linearGradient>
+
+    <linearGradient id="footer-wave-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.1" />
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.1" />
+    </linearGradient>
+
+    <filter id="footer-glow-blur" x="-30%" y="-80%" width="160%" height="260%">
+      <feGaussianBlur stdDeviation="24" />
+    </filter>
+
     <style>
-      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
-      .waveSlow {
-        animation: driftWave 5.2s linear infinite;
+      .footer-sans {
+        font-family: 'SF Pro Rounded', 'Nunito', 'Plus Jakarta Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
       }
-      @keyframes driftWave {
+      .footer-wave-flow {
+        animation: footerDrift 5.2s linear infinite;
+      }
+      @keyframes footerDrift {
         0% { transform: translateX(0px); }
-        100% { transform: translateX(-160px); }
+        100% { transform: translateX(-80px); }
       }
-    @media (prefers-reduced-motion: reduce) { .waveSlow { animation: none } }
+      @media (prefers-reduced-motion: reduce) {
+        .footer-wave-flow {
+          animation: none;
+        }
+      }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="858" height="60" rx="14" fill="#0c111b" stroke="#1C2230" stroke-width="1.25" />
+  <!-- Outer Bento Footer -->
+  <rect x="1" y="1" width="858" height="60" rx="18" fill="url(#footer-bg)" stroke="url(#footer-border)" stroke-width="1" />
 
-  <svg x="275" y="0" width="86" height="62" viewBox="0 0 86 62"><g>
-    <path class="waveSlow"
-      d="M 0 31 C 26 19, 54 19, 80 31 C 106 43, 134 43, 160 31 C 186 19, 214 19, 240 31 C 266 43, 294 43, 320 31 C 346 19, 374 19, 400 31 C 426 43, 454 43, 480 31 C 506 19, 534 19, 560 31 C 586 43, 614 43, 640 31 C 666 19, 694 19, 720 31 C 746 43, 774 43, 800 31 C 826 19, 854 19, 880 31 C 906 43, 934 43, 960 31 C 986 19, 1014 19, 1040 31"
-      fill="none" stroke="#799cc2" stroke-width="1.4" stroke-linecap="round" />
-  </g></svg>
-  <g fill="none" stroke="#7bd9e2" stroke-width="1.5"><rect x="28" y="23" width="21" height="16" rx="3"/><path d="m29 25 9.5 7 9.5-7"/></g>
+  <g clip-path="url(#footer-clip)">
+    <ellipse cx="430" cy="31" rx="160" ry="30" fill="#818cf8" opacity="0.07" filter="url(#footer-glow-blur)" />
+  </g>
 
-  <text x="61" y="37" class="sans" font-size="16" font-weight="500" fill="#e2ebf7">badro.zerraf05@gmail.com</text>
-  <text x="832" y="37" class="sans" font-size="16" font-weight="500" fill="#aebcd0" text-anchor="end">ENSIA · Algiers</text>
+  <!-- Left: Envelope + Email (x=36) -->
+  <g fill="none" stroke="#38bdf8" stroke-opacity="0.85" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="36" y="23" width="21" height="16" rx="4" />
+    <path d="M 37.5 25 L 46.5 31.5 L 55.5 25" />
+  </g>
+  <text x="67" y="35.5" class="footer-sans" font-size="14.5" font-weight="500" fill="#e2e8f0" letter-spacing="0.2">badro.zerraf05@gmail.com</text>
+
+  <!-- Center: Wave Divider centered at x=430 (x=378..482) -->
+  <svg x="378" y="11" width="104" height="40" viewBox="0 0 104 40">
+    <path class="footer-wave-flow"
+      d="M -80 20 C -67 11, -53 11, -40 20 C -27 29, -13 29, 0 20 C 13 11, 27 11, 40 20 C 53 29, 67 29, 80 20 C 93 11, 107 11, 120 20 C 133 29, 147 29, 160 20 C 173 11, 187 11, 200 20"
+      fill="none" stroke="url(#footer-wave-grad)" stroke-width="1.6" stroke-linecap="round" />
+  </svg>
+
+  <!-- Right: Location aligned to x=824 -->
+  <text x="824" y="35.5" class="footer-sans" font-size="14.5" font-weight="500" fill="#94a3b8" text-anchor="end" letter-spacing="0.2">ENSIA · Algiers</text>
 </svg>

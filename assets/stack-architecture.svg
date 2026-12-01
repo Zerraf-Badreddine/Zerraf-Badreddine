@@ -1,78 +1,143 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 218" width="860" height="218" role="img" aria-label="Systems and Toolchain across AI and Data, Apps and DevTools, and Edge Infrastructure">
   <defs>
-    <clipPath id="stackClip">
-      <rect x="1" y="1" width="858" height="216" rx="16" />
+    <clipPath id="stack-clip">
+      <rect x="1" y="1" width="858" height="216" rx="18" />
     </clipPath>
 
-    <linearGradient id="topSheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1C2230" stop-opacity="0" />
-      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.35" />
-      <stop offset="70%" stop-color="#818CF8" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#1C2230" stop-opacity="0" />
+    <linearGradient id="stack-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="55%" stop-color="#101622" />
+      <stop offset="100%" stop-color="#131924" />
     </linearGradient>
 
-    <linearGradient id="railGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" />
-      <stop offset="50%" stop-color="#818CF8" />
-      <stop offset="100%" stop-color="#34D399" />
+    <linearGradient id="stack-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24" />
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.22" />
     </linearGradient>
 
-    <linearGradient id="colGlow1" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.06" />
-      <stop offset="100%" stop-color="#0c111b" stop-opacity="0" />
+    <linearGradient id="stack-rail-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.85" />
     </linearGradient>
+
+    <filter id="stack-glow-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="32" />
+    </filter>
 
     <style>
-      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
-      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-      .pulseRail {
-        stroke-dasharray: 46 620;
-        animation: glide 5.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      .stack-sans {
+        font-family: 'SF Pro Rounded', 'Nunito', 'Plus Jakarta Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
       }
-      @keyframes glide {
-        0% { stroke-dashoffset: 666; opacity: 0.15; }
-        15% { opacity: 0.95; }
-        85% { opacity: 0.95; }
-        100% { stroke-dashoffset: 0; opacity: 0.15; }
+      .stack-dot-a { animation: stackPulse 4.2s ease-in-out infinite; }
+      .stack-dot-b { animation: stackPulse 4.2s ease-in-out infinite 1.4s; }
+      .stack-dot-c { animation: stackPulse 4.2s ease-in-out infinite 2.8s; }
+      .stack-rail-pulse {
+        stroke-dasharray: 44 640;
+        animation: stackGlide 6s ease-in-out infinite;
       }
-      @media (prefers-reduced-motion: reduce) { .pulseRail { animation: none } }
+      @keyframes stackPulse {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+      @keyframes stackGlide {
+        0% { stroke-dashoffset: 684; opacity: 0.2; }
+        20% { opacity: 0.9; }
+        80% { opacity: 0.9; }
+        100% { stroke-dashoffset: 0; opacity: 0.2; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .stack-dot-a, .stack-dot-b, .stack-dot-c, .stack-rail-pulse {
+          animation: none;
+        }
+      }
     </style>
   </defs>
 
-  <!-- Outer Frame -->
-  <rect x="1" y="1" width="858" height="216" rx="16" fill="#0c111b" stroke="#1C2230" stroke-width="1.25" />
+  <!-- Outer Bento Container -->
+  <rect x="1" y="1" width="858" height="216" rx="18" fill="url(#stack-bg)" stroke="url(#stack-border)" stroke-width="1" />
 
-  <g clip-path="url(#stackClip)">
-    <rect x="1" y="1" width="858" height="72" fill="url(#colGlow1)" opacity="0.55" />
-    <line x1="80" y1="1.5" x2="780" y2="1.5" stroke="url(#topSheen)" stroke-width="1.2" />
+  <g clip-path="url(#stack-clip)">
+    <ellipse cx="150" cy="110" rx="140" ry="70" fill="#38bdf8" opacity="0.06" filter="url(#stack-glow-blur)" />
+    <ellipse cx="430" cy="110" rx="140" ry="70" fill="#818cf8" opacity="0.06" filter="url(#stack-glow-blur)" />
+    <ellipse cx="710" cy="110" rx="140" ry="70" fill="#34d399" opacity="0.05" filter="url(#stack-glow-blur)" />
   </g>
 
-  <text x="28" y="32" class="sans" font-size="13" font-weight="600" letter-spacing="1.8" fill="#abbad0">SYSTEMS &amp; TOOLCHAIN</text>
-  <path d="M247 28H832 M291 56V164 M568 56V164" fill="none" stroke="#293648"/>
-  <g transform="translate(28,0)" class="sans">
-    <text y="77" font-size="22" font-weight="650" fill="#eef3fb">AI &amp; Data</text>
-    <text y="99" font-size="14" fill="#99a9c0">Models, analysis &amp; synthesis</text>
-    <text y="133" font-size="16" fill="#d4dfed">Python · Scikit-learn</text>
-    <text y="157" font-size="16" fill="#d4dfed">Jupyter · Synthetic Data</text>
-    <circle cx="4" cy="189" r="3.5" fill="#7adbe4"/>
-    <text x="16" y="194" font-size="13" fill="#7adbe4">Data</text>
-  </g>
-  <g transform="translate(314,0)" class="sans">
-    <text y="77" font-size="22" font-weight="650" fill="#eef3fb">Apps &amp; DevTools</text>
-    <text y="99" font-size="14" fill="#99a9c0">Desktop, mobile &amp; IDE extensions</text>
-    <text y="133" font-size="16" fill="#d4dfed">TypeScript · VS Code API</text>
-    <text y="157" font-size="16" fill="#d4dfed">PyQt5 · Dart &amp; Flutter</text>
-    <circle cx="4" cy="189" r="3.5" fill="#a9a6ff"/>
-    <text x="16" y="194" font-size="13" fill="#a9a6ff">Interface</text>
-  </g>
-  <g transform="translate(590,0)" class="sans">
-    <text y="77" font-size="22" font-weight="650" fill="#eef3fb">Edge &amp; Infra</text>
-    <text y="99" font-size="14" fill="#99a9c0">Serverless cron, state &amp; bots</text>
-    <text y="133" font-size="16" fill="#d4dfed">Cloudflare Workers · KV &amp; Cron</text>
-    <text y="157" font-size="16" fill="#d4dfed">Oracle SQL · Telegram API</text>
-    <circle cx="4" cy="189" r="3.5" fill="#72d7b2"/>
-    <text x="16" y="194" font-size="13" fill="#72d7b2">Automation</text>
-  </g>
-  <path d="M89 189H287 M397 189H562 M691 189H832" stroke="#2b384b"/>
-  <path class="pulseRail" d="M89 189H287 M397 189H562 M691 189H832" stroke="url(#railGrad)" fill="none"/>
+  <!-- Header -->
+  <text x="26" y="29" class="stack-sans" font-size="11.5" font-weight="500" fill="#94a3b8" letter-spacing="1.8">SYSTEMS &amp; TOOLCHAIN</text>
+  <line x1="210" y1="25" x2="834" y2="25" stroke="#94a3b8" stroke-opacity="0.12" stroke-width="1" />
+
+  <!-- Bento Card 1: AI & Data -->
+  <rect x="22" y="44" width="258" height="140" rx="12" fill="#131a27" fill-opacity="0.88" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1" />
+  <circle class="stack-dot-a" cx="42" cy="68" r="3.5" fill="#38bdf8" />
+  <text x="54" y="73" class="stack-sans" font-size="16" font-weight="600" fill="#f1f5f9" letter-spacing="0.4">AI &amp; Data</text>
+  <text x="38" y="94" class="stack-sans" font-size="12" font-weight="400" fill="#a3b2c7" letter-spacing="0.2">Models, analysis &amp; synthesis</text>
+
+  <rect x="38" y="109" width="74" height="26" rx="10" fill="#1a2335" stroke="#94a3b8" stroke-opacity="0.14" stroke-width="1" />
+  <text x="75" y="126" class="stack-sans" font-size="12" font-weight="500" fill="#dbe5f2" text-anchor="middle" letter-spacing="0.15">Python</text>
+
+  <rect x="120" y="109" width="104" height="26" rx="10" fill="#1a2335" stroke="#94a3b8" stroke-opacity="0.14" stroke-width="1" />
+  <text x="172" y="126" class="stack-sans" font-size="12" font-weight="500" fill="#dbe5f2" text-anchor="middle" letter-spacing="0.15">Scikit-learn</text>
+
+  <rect x="38" y="143" width="80" height="26" rx="10" fill="#1a2335" stroke="#94a3b8" stroke-opacity="0.14" stroke-width="1" />
+  <text x="78" y="160" class="stack-sans" font-size="12" font-weight="500" fill="#dbe5f2" text-anchor="middle" letter-spacing="0.15">Jupyter</text>
+
+  <rect x="126" y="143" width="120" height="26" rx="10" fill="#1a2335" stroke="#94a3b8" stroke-opacity="0.14" stroke-width="1" />
+  <text x="186" y="160" class="stack-sans" font-size="12" font-weight="500" fill="#dbe5f2" text-anchor="middle" letter-spacing="0.15">Synthetic Data</text>
+
+  <!-- Bento Card 2: Apps & DevTools -->
+  <rect x="301" y="44" width="258" height="140" rx="12" fill="#131a27" fill-opacity="0.88" stroke="#818cf8" stroke-opacity="0.16" stroke-width="1" />
+  <circle class="stack-dot-b" cx="321" cy="68" r="3.5" fill="#818cf8" />
+  <text x="333" y="73" class="stack-sans" font-size="16" font-weight="600" fill="#f1f5f9" letter-spacing="0.4">Apps &amp; DevTools</text>
+  <text x="317" y="94" class="stack-sans" font-size="12" font-weight="400" fill="#a3b2c7" letter-spacing="0.2">Desktop, mobile &amp; IDE extensions</text>
+
+  <rect x="317" y="109" width="94" height="26" rx="10" fill="#1a2335" stroke="#94a3b8" stroke-opacity="0.14" stroke-width="1" />
+  <text x="364" y="126" class="stack-sans" font-size="12" font-weight="500" fill="#dbe5f2" text-anchor="middle" letter-spacing="0.15">TypeScript</text>
+
+  <rect x="419" y="109" width="108" height="26" rx="10" fill="#1a2335" stroke="#94a3b8" stroke-opacity="0.14" stroke-width="1" />
+  <text x="473" y="126" class="stack-sans" font-size="12" font-weight="500" fill="#dbe5f2" text-anchor="middle" letter-spacing="0.15">VS Code API</text>
+
+  <rect x="317" y="143" width="74" height="26" rx="10" fill="#1a2335" stroke="#94a3b8" stroke-opacity="0.14" stroke-width="1" />
+  <text x="354" y="160" class="stack-sans" font-size="12" font-weight="500" fill="#dbe5f2" text-anchor="middle" letter-spacing="0.15">PyQt5</text>
+
+  <rect x="399" y="143" width="118" height="26" rx="10" fill="#1a2335" stroke="#94a3b8" stroke-opacity="0.14" stroke-width="1" />
+  <text x="458" y="160" class="stack-sans" font-size="12" font-weight="500" fill="#dbe5f2" text-anchor="middle" letter-spacing="0.15">Dart &amp; Flutter</text>
+
+  <!-- Bento Card 3: Edge & Infra -->
+  <rect x="580" y="44" width="258" height="140" rx="12" fill="#131a27" fill-opacity="0.88" stroke="#34d399" stroke-opacity="0.16" stroke-width="1" />
+  <circle class="stack-dot-c" cx="600" cy="68" r="3.5" fill="#34d399" />
+  <text x="612" y="73" class="stack-sans" font-size="16" font-weight="600" fill="#f1f5f9" letter-spacing="0.4">Edge &amp; Infra</text>
+  <text x="596" y="94" class="stack-sans" font-size="12" font-weight="400" fill="#a3b2c7" letter-spacing="0.2">Serverless cron, state &amp; bots</text>
+
+  <rect x="596" y="109" width="134" height="26" rx="10" fill="#1a2335" stroke="#94a3b8" stroke-opacity="0.14" stroke-width="1" />
+  <text x="663" y="126" class="stack-sans" font-size="12" font-weight="500" fill="#dbe5f2" text-anchor="middle" letter-spacing="0.15">Cloudflare Workers</text>
+
+  <rect x="738" y="109" width="84" height="26" rx="10" fill="#1a2335" stroke="#94a3b8" stroke-opacity="0.14" stroke-width="1" />
+  <text x="780" y="126" class="stack-sans" font-size="12" font-weight="500" fill="#dbe5f2" text-anchor="middle" letter-spacing="0.15">KV &amp; Cron</text>
+
+  <rect x="596" y="143" width="96" height="26" rx="10" fill="#1a2335" stroke="#94a3b8" stroke-opacity="0.14" stroke-width="1" />
+  <text x="644" y="160" class="stack-sans" font-size="12" font-weight="500" fill="#dbe5f2" text-anchor="middle" letter-spacing="0.15">Oracle SQL</text>
+
+  <rect x="700" y="143" width="108" height="26" rx="10" fill="#1a2335" stroke="#94a3b8" stroke-opacity="0.14" stroke-width="1" />
+  <text x="754" y="160" class="stack-sans" font-size="12" font-weight="500" fill="#dbe5f2" text-anchor="middle" letter-spacing="0.15">Telegram API</text>
+
+  <!-- Subtle Bottom Flow Rail & Accent Pills -->
+  <line x1="94" y1="200" x2="722" y2="200" stroke="#94a3b8" stroke-opacity="0.12" stroke-width="1.2" />
+  <path class="stack-rail-pulse" d="M 94 200 L 722 200" fill="none" stroke="url(#stack-rail-grad)" stroke-width="1.8" stroke-linecap="round" />
+
+  <rect x="26" y="190" width="68" height="20" rx="10" fill="#0d1117" />
+  <rect x="26" y="190" width="68" height="20" rx="10" fill="#38bdf8" fill-opacity="0.10" stroke="#38bdf8" stroke-opacity="0.26" stroke-width="1" />
+  <circle cx="40" cy="200" r="3" fill="#38bdf8" />
+  <text x="50" y="204" class="stack-sans" font-size="11.5" font-weight="500" fill="#7dd3fc" letter-spacing="0.2">Data</text>
+
+  <rect x="384" y="190" width="92" height="20" rx="10" fill="#0f151f" />
+  <rect x="384" y="190" width="92" height="20" rx="10" fill="#818cf8" fill-opacity="0.10" stroke="#818cf8" stroke-opacity="0.26" stroke-width="1" />
+  <circle cx="398" cy="200" r="3" fill="#818cf8" />
+  <text x="408" y="204" class="stack-sans" font-size="11.5" font-weight="500" fill="#a5b4fc" letter-spacing="0.2">Interface</text>
+
+  <rect x="722" y="190" width="110" height="20" rx="10" fill="#121823" />
+  <rect x="722" y="190" width="110" height="20" rx="10" fill="#34d399" fill-opacity="0.10" stroke="#34d399" stroke-opacity="0.26" stroke-width="1" />
+  <circle cx="736" cy="200" r="3" fill="#34d399" />
+  <text x="746" y="204" class="stack-sans" font-size="11.5" font-weight="500" fill="#6ee7b7" letter-spacing="0.2">Automation</text>
 </svg>
