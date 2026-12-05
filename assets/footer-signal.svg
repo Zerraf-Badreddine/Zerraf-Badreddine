@@ -77,7 +77,7 @@
     <rect x="36" y="23" width="21" height="16" rx="4" />
     <path d="M 37.5 25 L 46.5 31.5 L 55.5 25" />
   </g>
-  <text x="67" y="35.5" class="footer-sans" font-size="14.5" font-weight="500" fill="#e5e7eb" letter-spacing="0.2">badro.zerraf05@gmail.com</text>
+  <text x="67" y="35.5" class="footer-sans" font-size="14.5" font-weight="500" fill="#e5e7eb" letter-spacing="0.2">badreddine.zerraf@ensia.edu.dz</text>
 
   <!-- Center: Long Subtle Frosted Wave bridging Email and School (x=276..692, width=416) -->
   <svg x="276" y="11" width="416" height="40" viewBox="0 0 416 40">
